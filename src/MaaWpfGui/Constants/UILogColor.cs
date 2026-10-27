@@ -152,6 +152,11 @@ public static class UiLogColor
     /// </summary>
     public const string WsaSpecialScreenshot = "WsaSpecialScreenshot";
 
+    /// <summary>
+    /// The recommended color for AVD special screenshot.
+    /// </summary>
+    public const string AVDSpecialScreenshot = "AVDSpecialScreenshot";
+
     // I.S. Colors
 
     /// <summary>
