@@ -768,7 +768,10 @@ MAA を新しい独立したフォルダーに解凍するか、MAA に属さな
     <system:String x:Key="Connection.ARPS.NotEnabledMessage">ARPS スクリーンショットバックエンドが有効になっていません。Android 12 以降の実機であること、および USB デバッグ接続を確認してください</system:String>
     <system:String x:Key="Connection.ARPS.PowerOnIfScreenOff">画面消灯時に点灯</system:String>
     <system:String x:Key="Connection.ARPS.Tip" xml:space="preserve">Android 12 以降の実機向けです。
-USB デバッグでの接続を推奨します。</system:String>
+USB デバッグでの接続を推奨します。
+MaaFwAdb タッチモードとは併用できません。</system:String>
+    <system:String x:Key="Connection.AVD.ExtrasEnabled">AVD のスクリーンショット拡張モードを有効にする</system:String>
+    <system:String x:Key="Connection.AVD.ExtrasNotEnabledMessage">AVD スクリーンショットの強化 が有効になっていません。関連する設定を確認してください</system:String>
     <system:String x:Key="Connection.AccountSwitch">アカウントの切り替え</system:String>
     <system:String x:Key="Connection.AccountSwitch.ManualRun">今すぐ切り替える</system:String>
     <system:String x:Key="Connection.AccountSwitch.Tip" xml:space="preserve">切り替える必要があるアカウントを入力し、空白のままにしてアカウントの切り替えを停止します。
