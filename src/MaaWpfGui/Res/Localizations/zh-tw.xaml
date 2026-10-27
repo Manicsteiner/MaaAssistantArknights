@@ -769,6 +769,8 @@
     <system:String x:Key="Connection.ARPS.PowerOnIfScreenOff">熄屏時點亮螢幕</system:String>
     <system:String x:Key="Connection.ARPS.Tip" xml:space="preserve">適用於 Android 12 及以上的實體機，建議使用 USB 偵錯連線。
 不支援 MaaFwAdb 觸控模式。</system:String>
+    <system:String x:Key="Connection.AVD.ExtrasEnabled">啟用 AVD 截圖增強模式</system:String>
+    <system:String x:Key="Connection.AVD.ExtrasNotEnabledMessage">AVD 截圖增強未生效，請檢查相關設定</system:String>
     <system:String x:Key="Connection.AccountSwitch">帳號切換</system:String>
     <system:String x:Key="Connection.AccountSwitch.ManualRun">立即切換</system:String>
     <system:String x:Key="Connection.AccountSwitch.Tip" xml:space="preserve">需要切換到的帳號，留空以停用。
