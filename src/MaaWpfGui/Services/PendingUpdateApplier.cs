@@ -277,8 +277,8 @@ internal static partial class PendingUpdateApplier
         Match fakeOtaMatch = FakeOtaPackageNameRegex().Match(fileName);
         if (fakeOtaMatch.Success)
         {
-            string targetVersion = fullPackageMatch.Groups["version"].Value;
-            string packageArchitecture = fullPackageMatch.Groups["arch"].Value;
+            string targetVersion = fakeOtaMatch.Groups["version"].Value;
+            string packageArchitecture = fakeOtaMatch.Groups["arch"].Value;
             bool architectureMatched = string.Equals(normalizedArchitecture, packageArchitecture, StringComparison.OrdinalIgnoreCase);
             bool isUpgradeTarget = string.Equals(currentVersion, targetVersion);
 
