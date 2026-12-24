@@ -409,7 +409,7 @@ public class RoguelikeTaskUserControlModel : TaskSettingsViewModel, RoguelikeTas
         (Theme.Sarkaz, "Roguelike.Theme.Sarkaz"),
         (Theme.JieGarden, "Roguelike.Theme.JieGarden"),
         (Theme.BlackFlow, "Roguelike.Theme.BlackFlow")
-            .WithSecondaryKey("Common.NotAdapted", () => SettingsViewModel.GameSettings.ClientType is not (ClientType.Official or ClientType.Bilibili)));
+            .WithSecondaryKey("Common.NotAdapted", () => SettingsViewModel.GameSettings.ClientType is not (ClientType.Official or ClientType.Bilibili or ClientType.KR or ClientType.JP)));
 
     /// <summary>
     /// Gets or sets the Roguelike theme.
@@ -1468,7 +1468,9 @@ public class RoguelikeTaskUserControlModel : TaskSettingsViewModel, RoguelikeTas
                     var movement = subTaskDetails?["movement"]?.ToString() == "walk"
                         ? LocalizationHelper.GetString("Asst.Roguelike.BlackFlow.MovementWalk")
                         : LocalizationHelper.GetString("Asst.Roguelike.BlackFlow.MovementProcessing");
-                    var nodeName = subTaskDetails?["node_name"]?.ToString();
+
+                    // node_name 始终为简体中文，其他语言界面按 node_type 取本地化名称
+                    var nodeName = LocalizationHelper.CurrentCulture == "zh-cn" ? subTaskDetails?["node_name"]?.ToString() : null;
                     if (string.IsNullOrWhiteSpace(nodeName))
                     {
                         nodeName = LocalizeBlackFlowNodeType(subTaskDetails?["node_type"]?.ToString());
